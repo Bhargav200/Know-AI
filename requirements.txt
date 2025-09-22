@@ -1,0 +1,54 @@
+# Core Dependencies
+fastapi>=0.95.2,<1.0.0
+uvicorn[standard]>=0.22.0,<1.0.0
+python-multipart>=0.0.5,<1.0.0
+python-dotenv>=1.0.0,<2.0.0
+pydantic>=2.0.0,<3.0.0
+typing-extensions>=4.7.1,<5.0.0
+
+# HTTP Clients
+httpx>=0.24.0,<1.0.0
+requests>=2.31.0,<3.0.0
+aiohttp>=3.8.5,<4.0.0
+
+# Database
+sqlmodel>=0.0.8,<1.0.0
+alembic>=1.12.0,<2.0.0
+
+# AI & NLP
+openai>=1.4.0,<2.0.0
+tiktoken>=0.5.0,<1.0.0
+
+# Search APIs
+tavily-python>=0.2.0,<1.0.0
+google-search-results>=2.4.2,<3.0.0  # For SerpAPI
+
+# Content Extraction
+trafilatura>=1.7.0,<2.0.0
+pypdf>=3.14.0,<4.0.0
+beautifulsoup4>=4.12.2,<5.0.0
+lxml>=4.9.3,<5.0.0
+html5lib>=1.1,<2.0
+
+# Caching
+redis>=4.6.0,<5.0.0  # For rate limiting and caching
+
+# Security
+python-jose[cryptography]>=3.3.0,<4.0.0
+passlib[bcrypt]>=1.7.4,<2.0.0
+python-multipart>=0.0.5,<1.0.0
+
+# Development & Testing
+pytest>=7.4.0,<8.0.0
+pytest-mock>=3.12.0,<4.0.0
+pytest-asyncio>=0.21.1,<1.0.0
+pytest-cov>=4.1.0,<5.0.0
+black>=23.7.0,<24.0.0
+isort>=5.12.0,<6.0.0
+flake8>=6.1.0,<7.0.0
+mypy>=1.5.0,<2.0.0
+
+# Documentation
+mkdocs>=1.5.0,<2.0.0
+mkdocs-material>=9.1.0,<10.0.0
+mkdocstrings[python]>=0.22.0,<1.0.0

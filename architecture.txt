@@ -1,0 +1,8 @@
+[User Browser] -> POST /query -> [FastAPI Query Handler]
+                             -> calls [Search - SerpAPI] -> returns URLs
+                             -> for each URL -> [Fetcher + Extractor (trafilatura/pypdf)] -> returns text
+                             -> [Summarizer - LLM] -> structured report JSON
+                             -> [Database - SQLite] -> store report
+
+GET /reports -> [FastAPI] -> returns list
+GET /report/{id} -> returns report
