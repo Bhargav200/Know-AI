@@ -1,0 +1,5 @@
+app.log
+reports.db
+.env
+.env.example
+__pycache__/
